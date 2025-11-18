@@ -1,6 +1,8 @@
 import { CalculatorLayout } from "@/components/CalculatorLayout";
 import { Card } from "@/components/ui/card";
-import { Settings, Info, Shield, Zap } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Settings, Info, Shield, Zap, FileText } from "lucide-react";
+import { Link } from "wouter";
 
 export default function More() {
   return (
@@ -83,6 +85,26 @@ export default function More() {
                   <span className="font-medium">Web Application</span>
                 </div>
               </div>
+            </div>
+          </div>
+        </Card>
+
+        <Card className="p-6">
+          <div className="flex items-start gap-4">
+            <div className="p-3 rounded-xl bg-chart-1/10">
+              <FileText className="w-6 h-6 text-chart-1" />
+            </div>
+            <div className="flex-1">
+              <h3 className="text-lg font-semibold mb-2">Legal</h3>
+              <p className="text-sm text-muted-foreground mb-4">
+                Read our privacy policy to understand how we handle your data.
+              </p>
+              <Link href="/privacy" data-testid="link-privacy-policy">
+                <Button variant="outline" size="sm" className="w-full">
+                  <FileText className="w-4 h-4 mr-2" />
+                  View Privacy Policy
+                </Button>
+              </Link>
             </div>
           </div>
         </Card>

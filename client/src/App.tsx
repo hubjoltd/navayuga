@@ -12,6 +12,7 @@ import MRR from "@/pages/MRR";
 import DrillTap from "@/pages/DrillTap";
 import Hardness from "@/pages/Hardness";
 import More from "@/pages/More";
+import Privacy from "@/pages/Privacy";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -25,6 +26,7 @@ function Router() {
       <Route path="/drill-tap" component={DrillTap} />
       <Route path="/hardness" component={Hardness} />
       <Route path="/more" component={More} />
+      <Route path="/privacy" component={Privacy} />
       <Route path="/calculators" component={Home} />
       <Route path="/charts" component={DrillTap} />
       <Route path="/converter" component={Hardness} />
