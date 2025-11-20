@@ -93,8 +93,11 @@ client/
       DrillTap.tsx          # Drill & tap size chart
       Hardness.tsx          # Hardness converter
       More.tsx              # About/info page
+      Privacy.tsx           # Privacy policy page
     App.tsx               # Main app with routing
     index.css             # Global styles and design tokens
+public/
+  google7d8971bafbdecb3b.html  # Google domain verification file
 shared/
   schema.ts               # TypeScript types and material data
 server/
@@ -185,6 +188,9 @@ server/
 - Offline-first approach
 
 ## Recent Changes
+- 2025-11-20: Added Privacy Policy page at /privacy
+- 2025-11-20: Added Google domain verification file (google7d8971bafbdecb3b.html)
+- 2025-11-20: Updated More page with link to Privacy Policy
 - 2025-11-18: Initial implementation of all 6 calculators
 - 2025-11-18: Design system with dark blue/orange theme
 - 2025-11-18: Bottom navigation with smooth animations
