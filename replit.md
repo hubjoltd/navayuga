@@ -96,8 +96,12 @@ client/
       Privacy.tsx           # Privacy policy page
     App.tsx               # Main app with routing
     index.css             # Global styles and design tokens
-public/
-  google7d8971bafbdecb3b.html  # Google domain verification file
+    lib/
+      calculations.ts       # Calculation utility functions
+      queryClient.ts        # React Query configuration
+  public/
+    favicon.png             # App favicon
+    google7d8971bafbdecb3b.html  # Google domain verification file
 shared/
   schema.ts               # TypeScript types and material data
 server/
